@@ -1,0 +1,22 @@
+
+# Python environment
+venv/
+__pycache__/
+*.py[cod]
+
+# Testing
+.pytest_cache/
+
+# Sensitive credentials and keys
+auth/users.json
+keys/
+*.pem
+.env
+.env.*
+
+# Encrypted files and stored data
+storage/
+*.sfv
+
+# IDE files
+.vscode/

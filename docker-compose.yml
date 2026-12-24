@@ -1,0 +1,13 @@
+
+services:
+  secure-file-vault:
+    build: .
+    container_name: secure-file-vault
+
+    stdin_open: true
+    tty: true
+
+    volumes:
+      - ./keys:/app/keys:ro
+      - ./storage:/app/storage
+      - ./auth:/app/auth
